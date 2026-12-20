@@ -214,7 +214,7 @@ window.addEventListener("popstate",()=>{const id=history.state&&history.state.ga
 const luminGrid=document.getElementById('lumin-grid'),luminStatus=document.getElementById('lumin-status'),luminMore=document.getElementById('lumin-more');
 let luminPage=0,luminPages=1,luminBusy=false;
 function luminMsg(text){if(!luminStatus)return;luminStatus.textContent=text||'';luminStatus.style.display=text?'block':'none'}
-function luminFail(why){console.error('Lumin:',why);luminMsg('Lumin games could not load ('+why+'). Check the console, and turn off any ad blocker for this page.')}
+function luminFail(why){console.error('Lumin:',why);luminMsg('Lumin games could not load ('+why+'). coming soon, i gues????? or securly blocked the script...')}
 function luminTile(g,img){
   const name=g.name||g.id;
   return `<button class="game" type="button" data-lid="${esc(g.id)}" aria-label="Play ${esc(name)}" style="--accent:#80f1df;--accent2:#a995ff"><span class="icon-box">${img?`<img src="${esc(img)}" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">`:''}<span class="icon-fallback" style="display:${img?'none':'grid'}">✦</span></span><span class="shine" aria-hidden="true"></span><span class="game-info"><span class="game-title">${esc(name)}</span></span></button>`;
